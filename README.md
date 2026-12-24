@@ -11,10 +11,6 @@ A mid-level developer with a focus on Minecraft server plugins.
 - Skilled in building inter‑server architectures.  
 - Expertise and Minecraft Bedrock Protocol and movement physics (developer of an AntiCheat system on Lumi/Nukkit) 
 
-**Projects:**  
-- Developer of **LuxTime** — a Minecraft project.  
-  [Check it out on Telegram](https://t.me/luxtimeMcbe)  
-
 ---
 
 **Let's Connect**  
